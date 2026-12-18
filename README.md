@@ -12,7 +12,7 @@
 Bu kod yalnızca eğitim ve araştırma içindir. Gerçek sistemlerde izinsiz kullanımı suçtur.
 
 ## 🔗 Bağlantılar
-LinkedIn Post: [LinkedIn'deki paylaşım linki buraya eklenebilir]
+LinkedIn Post: linkedin.com/in/mikailazgın
 
 ## 🏷️ Etiketler
 `#CProgramming` `#WindowsAPI` `#CyberSecurity` `#RedTeam`  
